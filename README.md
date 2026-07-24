@@ -2,7 +2,7 @@
 
 A local-first AI assistant for Windows, written in C#. Talks to **Ollama** running fully offline on your own machine, or to the **OpenAI** / **Google Gemini** cloud APIs when you want a bigger model — switchable at any time from a pill in the title bar. Ships as two independent apps that share no code, so you can pick whichever fits the machine in front of you.
 
-![Kurmanov AI screenshot](KurmanovAI/screenshot1.png)
+![Kurmanov AI screenshot](screenshot1.png)
 
 ## Contents
 
